@@ -1,0 +1,6 @@
+{
+  "name": "Kasir Celluler",
+  "description": "Aplikasi Kasir POS Konter HP, Aksesoris, Pulsa, Paket Data & Service HP",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
